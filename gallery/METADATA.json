@@ -3,64 +3,64 @@
   "width": 512,
   "height": 512,
   "count": 8,
-  "avg_entropy_shannon": 6.1464413447006345,
-  "avg_entropy_spatial": 1.3250689069995814,
+  "avg_entropy_shannon": 6.039406478889492,
+  "avg_entropy_spatial": 1.5129364745191074,
   "items": [
     {
-      "seed": 1795435201,
-      "filename": "dream_1795435201.png",
-      "entropy_shannon": 7.592940772927202,
-      "entropy_spatial": 1.0644771857578723,
+      "seed": 1797274062,
+      "filename": "dream_1797274062.png",
+      "entropy_shannon": 6.471468022961328,
+      "entropy_spatial": 1.5439857687933223,
+      "unique_grays": 224
+    },
+    {
+      "seed": 1797274063,
+      "filename": "dream_1797274063.png",
+      "entropy_shannon": 5.660445304659652,
+      "entropy_spatial": 1.7077767003015065,
+      "unique_grays": 254
+    },
+    {
+      "seed": 1797274064,
+      "filename": "dream_1797274064.png",
+      "entropy_shannon": 6.596182543700922,
+      "entropy_spatial": 1.5114680045015534,
       "unique_grays": 255
     },
     {
-      "seed": 1795435202,
-      "filename": "dream_1795435202.png",
-      "entropy_shannon": 7.610050769404323,
-      "entropy_spatial": 0.8135780446332417,
-      "unique_grays": 247
+      "seed": 1797274065,
+      "filename": "dream_1797274065.png",
+      "entropy_shannon": 7.13718514553929,
+      "entropy_spatial": 1.3227253331749138,
+      "unique_grays": 248
     },
     {
-      "seed": 1795435203,
-      "filename": "dream_1795435203.png",
-      "entropy_shannon": 7.757883855428454,
-      "entropy_spatial": 0.8018772858527298,
-      "unique_grays": 238
+      "seed": 1797274066,
+      "filename": "dream_1797274066.png",
+      "entropy_shannon": 7.644591033054714,
+      "entropy_spatial": 0.8797035303906565,
+      "unique_grays": 235
     },
     {
-      "seed": 1795435204,
-      "filename": "dream_1795435204.png",
-      "entropy_shannon": 6.621486962264504,
-      "entropy_spatial": 1.5660129062375998,
-      "unique_grays": 253
+      "seed": 1797274067,
+      "filename": "dream_1797274067.png",
+      "entropy_shannon": 4.232425749668187,
+      "entropy_spatial": 1.6294934924077047,
+      "unique_grays": 139
     },
     {
-      "seed": 1795435205,
-      "filename": "dream_1795435205.png",
-      "entropy_shannon": 3.2554248427918195,
-      "entropy_spatial": 1.521155432710366,
-      "unique_grays": 70
+      "seed": 1797274068,
+      "filename": "dream_1797274068.png",
+      "entropy_shannon": 4.809940849876699,
+      "entropy_spatial": 2.0214661057816206,
+      "unique_grays": 234
     },
     {
-      "seed": 1795435206,
-      "filename": "dream_1795435206.png",
-      "entropy_shannon": 4.367892133842689,
-      "entropy_spatial": 1.687701007119244,
-      "unique_grays": 190
-    },
-    {
-      "seed": 1795435207,
-      "filename": "dream_1795435207.png",
-      "entropy_shannon": 5.23364323372876,
-      "entropy_spatial": 1.6845291154017514,
-      "unique_grays": 253
-    },
-    {
-      "seed": 1795435208,
-      "filename": "dream_1795435208.png",
-      "entropy_shannon": 6.732208187217334,
-      "entropy_spatial": 1.4612202782838442,
-      "unique_grays": 255
+      "seed": 1797274069,
+      "filename": "dream_1797274069.png",
+      "entropy_shannon": 5.7630131816551495,
+      "entropy_spatial": 1.4868728608015818,
+      "unique_grays": 254
     }
   ]
 }
