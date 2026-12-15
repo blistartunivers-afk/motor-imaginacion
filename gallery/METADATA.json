@@ -1,65 +1,30 @@
 {
   "palette": "viridis",
-  "width": 512,
-  "height": 512,
-  "count": 8,
-  "avg_entropy_shannon": 6.1464413447006345,
-  "avg_entropy_spatial": 1.3250689069995814,
+  "width": 256,
+  "height": 256,
+  "count": 3,
+  "avg_entropy_shannon": 6.750236029377497,
+  "avg_entropy_spatial": 1.3755539273742556,
   "items": [
     {
-      "seed": 1795435201,
-      "filename": "dream_1795435201.png",
-      "entropy_shannon": 7.592940772927202,
-      "entropy_spatial": 1.0644771857578723,
+      "seed": 1797295657,
+      "filename": "dream_1797295657.png",
+      "entropy_shannon": 5.471682258101247,
+      "entropy_spatial": 1.8792980510552106,
       "unique_grays": 255
     },
     {
-      "seed": 1795435202,
-      "filename": "dream_1795435202.png",
-      "entropy_shannon": 7.610050769404323,
-      "entropy_spatial": 0.8135780446332417,
-      "unique_grays": 247
+      "seed": 1797295658,
+      "filename": "dream_1797295658.png",
+      "entropy_shannon": 7.422748938156209,
+      "entropy_spatial": 1.0128913990266792,
+      "unique_grays": 249
     },
     {
-      "seed": 1795435203,
-      "filename": "dream_1795435203.png",
-      "entropy_shannon": 7.757883855428454,
-      "entropy_spatial": 0.8018772858527298,
-      "unique_grays": 238
-    },
-    {
-      "seed": 1795435204,
-      "filename": "dream_1795435204.png",
-      "entropy_shannon": 6.621486962264504,
-      "entropy_spatial": 1.5660129062375998,
-      "unique_grays": 253
-    },
-    {
-      "seed": 1795435205,
-      "filename": "dream_1795435205.png",
-      "entropy_shannon": 3.2554248427918195,
-      "entropy_spatial": 1.521155432710366,
-      "unique_grays": 70
-    },
-    {
-      "seed": 1795435206,
-      "filename": "dream_1795435206.png",
-      "entropy_shannon": 4.367892133842689,
-      "entropy_spatial": 1.687701007119244,
-      "unique_grays": 190
-    },
-    {
-      "seed": 1795435207,
-      "filename": "dream_1795435207.png",
-      "entropy_shannon": 5.23364323372876,
-      "entropy_spatial": 1.6845291154017514,
-      "unique_grays": 253
-    },
-    {
-      "seed": 1795435208,
-      "filename": "dream_1795435208.png",
-      "entropy_shannon": 6.732208187217334,
-      "entropy_spatial": 1.4612202782838442,
+      "seed": 1797295659,
+      "filename": "dream_1797295659.png",
+      "entropy_shannon": 7.3562768918750345,
+      "entropy_spatial": 1.2344723320408768,
       "unique_grays": 255
     }
   ]
