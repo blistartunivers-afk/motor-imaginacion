@@ -1,8 +1,8 @@
 # Motor de Imaginacion — Indice de galeria
 # Paleta por defecto: viridis
-# Dimension: 256x256
-# Total archivos: 161
-# Entropia espacial (min, avg): 1.01, 1.38
+# Dimension: 512x512
+# Total archivos: 148
+# Entropia espacial (min, avg): 1.36, 1.49
 dream_1785812859.pgm
 dream_1785813262.pgm
 dream_1785813267.pgm
@@ -143,24 +143,11 @@ dream_1795435205.png
 dream_1795435206.png
 dream_1795435207.png
 dream_1795435208.png
-dream_1797294850.png
-dream_1797294851.png
-dream_1797295293.png
-dream_1797295294.png
-dream_1797295295.png
-dream_1797295296.png
-dream_1797295297.png
-dream_1797295298.png
-dream_1797295299.png
-dream_1797295300.png
-dream_1797295472.png
-dream_1797295473.png
-dream_1797295474.png
-dream_1797295475.png
-dream_1797295476.png
-dream_1797295477.png
-dream_1797295478.png
-dream_1797295479.png
-dream_1797295657.png palette=viridis ent_spatial=1.88
-dream_1797295658.png palette=viridis ent_spatial=1.01
-dream_1797295659.png palette=viridis ent_spatial=1.23
+dream_1797305672.png palette=viridis ent_spatial=1.46
+dream_1797305673.png palette=viridis ent_spatial=1.36
+dream_1797305674.png palette=viridis ent_spatial=1.37
+dream_1797305675.png palette=viridis ent_spatial=1.54
+dream_1797305676.png palette=viridis ent_spatial=1.66
+dream_1797305677.png palette=viridis ent_spatial=1.45
+dream_1797305678.png palette=viridis ent_spatial=1.55
+dream_1797305679.png palette=viridis ent_spatial=1.51
