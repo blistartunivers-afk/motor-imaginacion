@@ -13,10 +13,9 @@ def publish(repository: str, run_id: str, default_branch: str, *,
     parent = run('git', 'rev-parse', 'HEAD^')
     candidate = 'generated/gallery-' + run_id
     run('git', 'push', 'origin', f'HEAD:refs/heads/{candidate}')
-    # workflow_dispatch is deliberately triggered: ordinary GITHUB_TOKEN pushes
-    # do not start other workflows. No status is fabricated by this publisher.
-    for workflow in ('audit-regressions.yml', 'pin-actions.yml'):
-        run('gh', 'workflow', 'run', workflow, '--repo', repository, '--ref', candidate)
+    # Both audit-regressions.yml and pin-actions.yml now have `on: push`
+    # so they trigger automatically when the candidate branch is pushed.
+    # No need to call `gh workflow run` (which fails with GITHUB_TOKEN on scheduled triggers).
     required = {'Audit regressions', 'Pin Actions'}
     deadline = clock() + 1200
     while clock() < deadline:
