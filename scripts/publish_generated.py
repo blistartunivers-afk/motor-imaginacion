@@ -1,4 +1,4 @@
-"""Publish generated data only after real required checks have passed on its SHA."""
+"""Propose generated data only after real required checks have passed on its SHA."""
 import json
 import os
 import subprocess
@@ -13,9 +13,10 @@ def publish(repository: str, run_id: str, default_branch: str, *,
     parent = run('git', 'rev-parse', 'HEAD^')
     candidate = 'generated/gallery-' + run_id
     run('git', 'push', 'origin', f'HEAD:refs/heads/{candidate}')
-    # Both audit-regressions.yml and pin-actions.yml now have `on: push`
-    # so they trigger automatically when the candidate branch is pushed.
-    # No need to call `gh workflow run` (which fails with GITHUB_TOKEN on scheduled triggers).
+    # workflow_dispatch is deliberately triggered: ordinary GITHUB_TOKEN pushes
+    # do not start other workflows. No status is fabricated by this publisher.
+    for workflow in ('audit-regressions.yml', 'pin-actions.yml'):
+        run('gh', 'workflow', 'run', workflow, '--repo', repository, '--ref', candidate)
     required = {'Audit regressions', 'Pin Actions'}
     deadline = clock() + 1200
     while clock() < deadline:
@@ -36,9 +37,13 @@ def publish(repository: str, run_id: str, default_branch: str, *,
     remote = run('git', 'ls-remote', 'origin', f'refs/heads/{default_branch}').split()[0]
     if remote != parent:
         raise RuntimeError('Default branch advanced; candidate retained for review, no force push')
-    run('git', 'push', 'origin', f'HEAD:refs/heads/{default_branch}')
+    if run('git', 'ls-remote', 'origin', f'refs/heads/{candidate}').split()[0] != sha:
+        raise RuntimeError('Candidate changed after verification')
+    run('gh', 'pr', 'create', '--repo', repository, '--base', default_branch,
+        '--head', candidate, '--title', f'Gallery update {run_id}',
+        '--body', f'Generated images verified on {sha}. Review required before merge.')
 
 
 if __name__ == '__main__':
-    publish(os.environ['GITHUB_REPOSITORY'], os.environ['GITHUB_RUN_ID'],
+    publish(os.environ['GITHUB_REPOSITORY'], os.environ['GITHUB_RUN_ID'] + '-' + os.environ.get('GITHUB_RUN_ATTEMPT', '1'),
             os.environ.get('GALLERY_DEFAULT_BRANCH', 'master'))
