@@ -38,7 +38,7 @@ except (ImportError, ValueError):
         # Fallback final: si el modulo de paletas no esta disponible, modo raw.
         get_palette = None  # type: ignore
         apply_palette = None  # type: ignore
-        list_palettes = lambda: ["raw"]  # type: ignore
+        list_palettes = lambda: []  # type: ignore
         _spatial_entropy_palettes = None  # type: ignore
 
 
@@ -277,10 +277,10 @@ def parse_args(argv=None):
                    help="Directorio de salida (default: gallery).")
     p.add_argument("--format", choices=("png", "pgm"), default="png",
                    help="Formato de imagen (default: png).")
-    p.add_argument("--palette", default="viridis",
-                   help="Paleta perceptualmente uniforme: "
-                        + ", ".join(list_palettes()) + " o 'raw' "
-                        "(default: viridis).")
+    palettes = list_palettes()
+    p.add_argument("--palette", choices=[*palettes, "raw"],
+                   default="viridis" if "viridis" in palettes else "raw",
+                   help="Paleta de salida (default: %(default)s).")
     p.add_argument("--seed-base", type=int, default=None,
                    help="Seed base. Si se omite, usa timestamp.")
     p.add_argument("--update-index", action="store_true",

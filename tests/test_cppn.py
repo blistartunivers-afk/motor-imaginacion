@@ -83,6 +83,16 @@ class TestCPPNImage(unittest.TestCase):
             self.assertEqual(img.mode, "RGB")
 
     @unittest.skipUnless(HAS_PIL, "Pillow no disponible")
+    def test_cli_rejects_unknown_palette(self):
+        result = subprocess.run(
+            [sys.executable, "-m", "scripts.generate_gallery", "--palette", "inexistente"],
+            capture_output=True,
+            text=True,
+        )
+        self.assertEqual(result.returncode, 2)
+        self.assertIn("invalid choice", result.stderr)
+        self.assertIn("inexistente", result.stderr)
+
     def test_cli_batch(self):
         """La CLI genera --count sueños y crea INDEX.txt con --update-index."""
         repo = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
